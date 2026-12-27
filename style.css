@@ -1,0 +1,30 @@
+body
+ {
+    background-color: rgba(54, 28, 28, 0.9) ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+  }
+  
+  .container
+  {
+    text-align: center;
+    background-color:#f0e4dd;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    font-weight:bolder;
+  }
+  
+  button
+  {
+    padding: 10px 20px;
+    font-size: 16px;
+    margin-top: 20px;
+    cursor: pointer;
+    background-color: rgba(54, 28, 28, 0.9);
+    border-radius: 10px;
+  }
+  
